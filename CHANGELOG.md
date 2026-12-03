@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.4.1 — 2026-12-03
+
 - `preboot uninstall` now also removes `/etc/nandwash` when it is left empty (it kept the empty folder). A folder
   that still holds other files is left alone.
 
